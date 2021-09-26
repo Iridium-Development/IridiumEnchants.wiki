@@ -1,0 +1,1 @@
+Anyone is welcome to add or edit the content on the IridiumEnchants wiki, all we ask is that you keep content accurate, helpful, and relevant.
